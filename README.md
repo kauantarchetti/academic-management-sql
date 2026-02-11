@@ -20,6 +20,10 @@ Este projeto foi desenvolvido como um estudo técnico focado na exploração das
 
   - Cláusulas de Ranking: Utilização de TOP WITH TIES para lidar de forma técnica com empates em ordenações de carga horária.
 
+**Diagrama do Banco De Dados**
+<img width="800" height="767" alt="image" src="https://github.com/user-attachments/assets/bcc30c81-8c55-4c54-8b57-82e25a92e1ff" />
+
+
 **Organização dos Scripts**
 - Os arquivos foram numerados de forma a seguir uma ordem lógica e de hierarquia:
 
@@ -57,3 +61,21 @@ academic-management-sql/
 └── README.md
 ```
 
+**Como Executar o Projeto**
+Para reproduzir este laboratório em sua máquina, siga estes passos:
+
+- 1. Preparação dos Arquivos
+  - Clone este repositório ou baixe os arquivos na pasta data.
+  - Crie uma pasta em seu computador (Ex: C:\SQL\data\).
+  - Coloque todos os arquivos .csv e .xml dentro dessa pasta. É fundamental que os nomes dos arquivos não sejam alterados.
+
+- 2. Configuração do Caminho (Variáveis)
+  - O script de carga foi desenvolvido com SQL Dinâmico para facilitar a portabilidade. Você não precisa editar o código inteiro, apenas a configuração inicial:
+
+  - Abra o arquivo 00_configs.sql
+
+  - Logo no início, localize a variável @BasePath.
+
+  - Altere o valor para o caminho exato da pasta onde você salvou os arquivos.
+
+  - Exemplo: DECLARE @BasePath VARCHAR(500) = 'C:\SuaPasta\ProjetoSQL\data\';
