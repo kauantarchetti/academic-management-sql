@@ -1,0 +1,3 @@
+id_aluno,id_turma,data_matricula,status,nota_final
+2,2,20260208,ATIVO,7
+4,3,20260209,TRANCADO,0

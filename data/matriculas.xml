@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BCPFORMAT xmlns="http://schemas.microsoft.com/sqlserver/2004/bulkload/format" 
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <RECORD>
+    <FIELD ID="1" xsi:type="CharTerm" TERMINATOR="," MAX_LENGTH="11"/>
+    <FIELD ID="2" xsi:type="CharTerm" TERMINATOR="," MAX_LENGTH="11"/>
+    <FIELD ID="3" xsi:type="CharTerm" TERMINATOR="," MAX_LENGTH="8"/>
+    <FIELD ID="4" xsi:type="CharTerm" TERMINATOR="," MAX_LENGTH="15"/>
+    <FIELD ID="5" xsi:type="CharTerm" TERMINATOR="\r\n" MAX_LENGTH="20"/>
+  </RECORD>
+  <ROW>
+    <COLUMN SOURCE="1" NAME="id_aluno" xsi:type="SQLINT"/>
+    <COLUMN SOURCE="2" NAME="id_turma" xsi:type="SQLINT"/>
+    <COLUMN SOURCE="3" NAME="data_matricula" xsi:type="SQLDATE"/>
+    <COLUMN SOURCE="4" NAME="status" xsi:type="SQLVARYCHAR"/>
+    <COLUMN SOURCE="5" NAME="nota_final" xsi:type="SQLDECIMAL"/>
+  </ROW>
+</BCPFORMAT>
