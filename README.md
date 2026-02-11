@@ -23,6 +23,10 @@ Este projeto foi desenvolvido como um estudo técnico focado na exploração das
 **Organização dos Scripts**
 - Os arquivos foram numerados de forma a seguir uma ordem lógica e de hierarquia:
 
+
+##  Estrutura do Projeto
+
+```bash
 academic-management-sql/
 │
 ├── data/
@@ -43,12 +47,13 @@ academic-management-sql/
 │   ├── 00_config.sql
 │   ├── 01_aluno.sql
 │   ├── 02_curso.sql
-|   ├── 03_professor.sql
-|   ├── 04_departamento.sql
-|   ├── 05_turma.sql
-|   ├── 06_matricula
-|   ├── 07_inserts.sql
-|   ├── 08_consultas.sql| 
-│   └── 
+│   ├── 03_professor.sql
+│   ├── 04_departamento.sql
+│   ├── 05_turma.sql
+│   ├── 06_matricula.sql
+│   ├── 07_inserts.sql
+│   └── 08_consultas.sql
 │
 └── README.md
+```
+
